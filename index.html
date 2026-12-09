@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar md:navbar-expand color">
+      <div class="container">
+        <a class="navbar-brand fs-xl" href="#">food</a>
+        <button
+          class="btn-icon navbar-toggler"
+          type="button"
+          data-bs-toggle="drawer"
+          data-bs-target="#navbarDrawer"
+          aria-controls="navbarDrawer"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+        <dialog
+          class="drawer drawer-end"
+          id="navbarDrawer"
+          aria-labelledby="navbarDrawerLabel"
+        >
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="drawer-body mb-2 md:mb-0">
+            <ul class="nav navbar-nav ms-auto fs-lg ">
+              <li class="nav-item ">
+                <a class="nav-link fg-white" href="#">corn</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fg-white" href="#">carrot</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fg-white" href="#">pizza</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link fg-white" href="#">soup</a>
+                </li>
+              <li class="nav-item">
+               <a class="nav-link fg-white" href="#">pasta</a>
+              </li> 
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+
+    <section>
+      <div class="container">
+        <div id="rowBody" class="row"></div>
+      </div>
+    </section>
+
+    <section  id="loader">
+      <!-- From Uiverse.io by JkHuger -->
+      <div class="loader"></div>
+    </section>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+  </body>
+</html>
